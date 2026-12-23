@@ -2,7 +2,7 @@
 layout: about
 title: about
 permalink: /
-subtitle: <a href='https://imld.de/en/'>Interactive Media Lab Dresden</a>, PhD Student, Human-Computer Interaction (HCI)
+subtitle: <a href='https://imld.de/en/'>Interactive Media Lab Dresden</a>, Postdoctoral Researcher, Human-Computer Interaction (HCI)
 
 profile:
   align: right
@@ -27,10 +27,10 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-I’m a final-year PhD student at the <a href='https://imld.de/en/'> Interactive Media Lab</a>, Technische Universität Dresden, supervised by Professor <a href='https://imld.de/en/our-group/team/raimund-dachselt/'> Raimund Dachselt</a>. My research explores how mixed and augmented reality can support data exploration, interaction, sensemaking, and storytelling.
+I’m a postdoctoral researcher at the <a href='https://imld.de/en/'>Interactive Media Lab</a>, TU Dresden, where I defended my PhD in 2026 under the supervision of Professor <a href='https://imld.de/en/our-group/team/raimund-dachselt/'>Raimund Dachselt</a>.
 
-I’m currently writing my dissertation, `Spatial Organization and Association Strategies for Mixed Reality Content`. It examines the spatiality of immersive technologies, especially where and how to place virtual content (e.g., documents) in situated contexts.
+My research explores how mixed and augmented reality can support data exploration, interaction, sensemaking, and storytelling. I’m particularly interested in how we can meaningfully organize and interact with digital information in space, and how our physical and social surroundings shape these experiences.
 
-Outside research, I love indoor bouldering (especially dynos), street photography, and visiting contemporary and classic art museums. I’m particularly drawn to exhibition curation, industrial design, and architecture. At my core, I’m fascinated by how artifacts mediate and shape our relationships—both with each other and with the environment.
+Outside of research, I enjoy indoor bouldering (especially dynos) and visiting contemporary and classical art museums. I’m particularly drawn to exhibition curation, industrial design, and architecture. More broadly, I’m fascinated by how artifacts shape our relationships with one another and with the world around us.
 
-I split my time between Dresden and Berlin. If any of this resonates, feel free to reach out! I’m always happy to grab a coffee, swap ideas, and explore new collaborations.
+I split my time between Dresden and Berlin. If any of this resonates, feel free to reach out! I’m always happy to grab a coffee, exchange ideas, and explore new collaborations.
